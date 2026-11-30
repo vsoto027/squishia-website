@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="round" data-ground="sand" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Squishia: Christmas Adventure | 3D toy and ABC game for iPhone and iPad</title>
+<meta name="description" content="100 holiday levels across four animated worlds, 26 crystal 3D ABC letters, and five play rooms for ages 3 to 8. Free to play offline with zero ads.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Squishia: Christmas Adventure | 3D toy and ABC game for iPhone and iPad">
+<meta property="og:description" content="100 holiday levels across four animated worlds, 26 crystal 3D ABC letters, and five play rooms for ages 3 to 8. Zero ads, offline play.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#cbe4f2">
+<!-- <link rel="canonical" href="https://squishia.com/"> -->
+<meta name="site-kind" content="gaming">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&family=Figtree:wght@400..600&family=Martian+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #cbe4f2; --p-surface: #bcdcee; --p-ink: #0a0a0a; --p-muted: #44606e;
+  --p-accent: #b0298f; --p-accent-ink: #ffffff; --p-action: #b0298f; --p-action-ink: #ffffff;
+  --p-inv-bg: #0a0a0a; --p-inv-surface: #151616; --p-inv-ink: #cbe4f2; --p-inv-muted: #79878f;
+  --p-inv-accent: #b0298f; --p-inv-accent-ink: #ffffff; --p-inv-action: #b0298f; --p-inv-action-ink: #ffffff;
+  --font-display: "Sora", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.045em;
+  --ly-scale: 0.9;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  .hero--film .hero__media > picture { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero--film .hero__media > picture > img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--ly-pos, 64% 48%); }
+  .statement > .wrap { justify-content: flex-start; gap: var(--s-7); }
+  .statement__body { display: grid; gap: var(--s-5); align-content: start; }
+  .statement__body > .t-lead { max-width: 58ch; }
+  .fact-cols { padding-top: var(--s-4); }
+  .fact-cols__item { display: grid; gap: var(--s-2); align-content: start; }
+  .fact-cols__val { font: var(--display-weight) var(--t-h3)/1.15 var(--font-display); letter-spacing: var(--display-tracking); color: var(--ink); }
+  .fact-cols__item p { color: var(--ink); max-width: 32ch; }
+  #worlds .frame--photo, #download .frame--photo { width: 100%; height: auto; aspect-ratio: 4 / 3; align-self: start; }
+  #play .tile { align-content: start; }
+  #play .tile h3 { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
+  #offline > .wrap { justify-content: flex-start; gap: var(--s-5); }
+  .platform-marks { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: var(--s-5); margin-bottom: var(--s-4); }
+  .footer__legal { gap: var(--s-2) var(--s-5); }
+  .close__word { line-height: 1.08; overflow: visible; padding-top: 0.04em; font-size: clamp(48px, 13vw, 188px); }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .hero__over > :first-child { max-width: 520px; justify-self: start; }
+    #play .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: var(--s-5); }
+    #play .tile { grid-column: auto / span 6; gap: var(--s-3); }
+    #play .tile:nth-child(3) { grid-column: 1 / -1; }
+    #play .tile:nth-child(3) .tile__media { aspect-ratio: 21 / 9; max-height: 196px; }
+    #play .tile__media { aspect-ratio: 16 / 9; }
+    #play .section-head, #worlds .section-head, #download .section-head { margin-bottom: var(--s-5); }
+    #worlds .rows > li, #download .rows > li { padding-block: var(--s-3); }
+    #worlds .frame--photo { aspect-ratio: 16 / 9; max-height: 310px; margin-top: var(--s-5); }
+    #download .frame--photo { aspect-ratio: 16 / 9; max-height: 288px; margin-top: var(--s-4); }
+    #download .platform-marks { margin-top: var(--s-4); margin-bottom: var(--s-3); }
+    #faq .faq > .faq__item { padding: var(--s-4) 0; }
+  }
+  @media (max-width: 639px) {
+    .hero--film .hero__media > picture > img { object-position: var(--ly-pos-phone, 56% 12%); }
+    .hero__over { padding: var(--s-3); }
+    .hero__over > :first-child { max-width: min(308px, 100%); padding: var(--s-4); justify-self: start; }
+    .hero--film .ly-play { width: 100%; }
+    #worlds .section-head, #play .section-head, #download .section-head { margin-bottom: var(--s-4); }
+    #worlds .section-head p, #play .section-head p, #download .section-head p { display: none; }
+    #worlds .rows > li { padding-block: 10px; }
+    #worlds .rows > li > p { font-size: var(--t-small); line-height: 1.35; }
+    #worlds .frame--photo { aspect-ratio: 16 / 9; margin-top: var(--s-4); }
+    #play .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4) var(--s-3); }
+    #play .tile { grid-column: auto / span 1; gap: var(--s-2); }
+    #play .tile:nth-child(3) { grid-column: 1 / -1; }
+    #play .tile:nth-child(3) .tile__media { aspect-ratio: 16 / 9; }
+    #play .tile h3 { font-size: var(--t-body); line-height: 1.25; }
+    #play .tile p { font-size: var(--t-small); line-height: 1.4; }
+    .statement > .wrap { gap: var(--s-5); }
+    .statement__body { gap: var(--s-3); }
+    #physics .mo-lt__type { font-size: clamp(38px, 10.8vw, 54px); }
+    #parents .mo-wh__text { font-size: clamp(24px, 6.4vw, 30px); }
+    .fact-cols { row-gap: var(--s-4); padding-top: var(--s-2); }
+    .fact-cols__item { gap: var(--s-1); }
+    #faq .section-head { margin-bottom: var(--s-3); }
+    #faq .faq { margin-top: var(--s-2); }
+    #faq .faq > .faq__item { padding: 12px 0; gap: 3px; }
+    #faq .faq > .faq__item h3 { font-size: var(--t-body); line-height: 1.3; }
+    #faq .faq > .faq__item p { font-size: 14.5px; line-height: 1.42; }
+    #download .rows > li { padding-block: 8px; font-size: var(--t-small); }
+    #download .platform-marks { margin-top: var(--s-3); margin-bottom: var(--s-2); gap: var(--s-2); }
+    #download .frame--photo { aspect-ratio: 16 / 9; max-height: 172px; margin-top: var(--s-3); }
+    .footer__legal { flex-direction: column; align-items: flex-start; gap: 0; }
+  }
+  @media (max-width: 359px) {
+    .nav__logo img { height: 20px; width: auto; }
+    .nav:not(.is-open) .nav__actions .btn { padding-inline: 10px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<!-- type: software (site-kind: gaming)
+     deal: hero film, nav nav-centre, close close-word, footer footer-statement, rhythm media-band, buttons solid, mark client Retina wordmark, ground sand, radius round, palette sky-sand, type sora
+     moments: liquid-type (#physics), word-highlight (#parents) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><img src="media/squishia-logo.png" alt="Squishia" width="87" height="26"></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#worlds">Worlds <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">The game</p>
+              <a href="#worlds">Four animated holiday worlds<span>Candy Winterland through Toyland</span></a>
+              <a href="#play">Three ways kids play<span>Workshop, ABCs, and play rooms</span></a>
+              <a href="#physics">Metal 3D squish engine<span>60 fps translucent jelly toys</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">For families</p>
+              <a href="#offline">Squishia offline mode<span>Zero Wi-Fi needed on trips</span></a>
+              <a href="#parents">Apple Kids privacy<span>Zero ads and parent gate</span></a>
+              <a href="#download">Free on iPhone and iPad<span>Specs and App Store link</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#play">Play</a></div>
+      <div class="nav__item"><a class="nav__link" href="#parents">Parents</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#download">Download Squishia</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO: dealt film hero (hero-film.html) with custom key art poster and click-to-play 0:14 preview reel -->
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <picture>
+          <source media="(max-width: 639px)" srcset="media/hero-keyart-phone.webp">
+          <img src="media/hero-keyart.webp" width="1920" height="1200" alt="Crystal Santa Bear, Jelly Nutcracker, Mint Bear, Swirl Cone, and Snow Monster in a snowy holiday Toyland village" style="--ly-pos: 64% 48%; --ly-pos-phone: 56% 12%" fetchpriority="high" data-source="client" data-subject="Squishia Christmas Adventure key art">
+        </picture>
+        <div class="hero__over">
+          <div>
+            <h1 id="hero-h">Squishia, a 3D toy and ABC game</h1>
+            <p class="hero__lead">100 holiday levels across four animated worlds for ages 3 to 8 on iPhone and iPad. Free to play with zero ads.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#download">Download Squishia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+              <a class="btn btn--secondary" href="#worlds">See the four worlds</a>
+            </div>
+          </div>
+          <button class="ly-play" type="button" data-film="media/squishia-preview.mp4">
+            <span class="ly-play__disc"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span>
+            <span class="ly-play__label">Watch preview<small>Worlds, toys and ABCs, 0:14</small></span>
+          </button>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- THE FOUR WORLDS: interactive peek-list on shared span-5 / span-6 start-7 split -->
+  <section class="section" id="worlds" aria-labelledby="worlds-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="worlds-h">Four animated holiday worlds</h2>
+        <p>Select a land to preview its map. Each world holds 25 levels running at 60 frames per second.</p>
+      </div>
+      <div class="grid grid--top" data-peek>
+        <ul class="rows span-5">
+          <li data-peek-to="winterland" tabindex="0">
+            <span class="rows__name">Candy Winterland</span>
+            <p>Gingerbread cottages, peppermint bridges, and icy ponds.</p>
+            <span class="rows__value">Levels 1–25</span>
+          </li>
+          <li data-peek-to="icecream" tabindex="0">
+            <span class="rows__name">Ice Cream Land</span>
+            <p>Pouring chocolate falls, mint hills, and waffle bridges.</p>
+            <span class="rows__value">Levels 26–50</span>
+          </li>
+          <li data-peek-to="icypeak" tabindex="0">
+            <span class="rows__name">Icy Candy Mountain</span>
+            <p>Glacier caves, striped peppermint pines, and yeti trails.</p>
+            <span class="rows__value">Levels 51–75</span>
+          </li>
+          <li data-peek-to="toyland" tabindex="0">
+            <span class="rows__name">Toyland</span>
+            <p>Rotating clockwork brass gates, steam trains, and palace.</p>
+            <span class="rows__value">Levels 76–100</span>
+          </li>
+        </ul>
+        <div class="frame frame--photo span-6 start-7">
+          <img class="frame__img" data-peek-for="winterland" src="media/world-winterland.webp" srcset="media/world-winterland-sm.webp 640w, media/world-winterland.webp 900w" sizes="(max-width: 639px) 342px, 628px" width="900" height="675" alt="Candy Winterland saga map with gingerbread cottage, peppermint bridge, and icy pond" loading="lazy" decoding="async" data-source="client" data-subject="Candy Winterland map">
+          <img class="frame__img" data-peek-for="icecream" src="media/world-icecream.webp" srcset="media/world-icecream-sm.webp 640w, media/world-icecream.webp 900w" sizes="(max-width: 639px) 342px, 628px" width="900" height="675" alt="Ice Cream Land saga map with pouring chocolate waterfall, mint-chip hills, and waffle bridge" loading="lazy" decoding="async" hidden data-source="client" data-subject="Ice Cream Land map">
+          <img class="frame__img" data-peek-for="icypeak" src="media/world-icypeak.webp" srcset="media/world-icypeak-sm.webp 640w, media/world-icypeak.webp 900w" sizes="(max-width: 639px) 342px, 628px" width="900" height="675" alt="Icy Candy Mountain saga map with blue snow monster beside a winding icy trail and candy canes" loading="lazy" decoding="async" hidden data-source="client" data-subject="Icy Candy Mountain map">
+          <img class="frame__img" data-peek-for="toyland" src="media/world-toyland.webp" srcset="media/world-toyland-sm.webp 640w, media/world-toyland.webp 900w" sizes="(max-width: 639px) 342px, 628px" width="900" height="675" alt="Toyland saga map with golden carousel, holiday steam train on brick viaduct, and nutcrackers" loading="lazy" decoding="async" hidden data-source="client" data-subject="Toyland map">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENT 1: liquid-type statement showcasing Squishia's 60 FPS Metal gelatin physics -->
+  <section class="section statement" id="physics" data-moment="liquid-type" data-moment-opts='{"strength": 1}' aria-labelledby="physics-h">
+    <div class="wrap">
+      <div class="statement__body">
+        <p class="t-label">Metal 3D squish engine</p>
+        <h2 class="mo-lt__type" id="physics-h">Press, stretch and squish every toy</h2>
+        <p class="t-lead">Squishia shades every holiday toy and alphabet letter in translucent fruit gelatin at 60 frames per second, paired with CoreHaptics taps for iPhone and iPad.</p>
+      </div>
+      <div class="grid fact-cols">
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">60 fps</span>
+          <p>Real-time Metal soft-body jelly shaders tuned for Apple GPUs.</p>
+        </div>
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">22 toys</span>
+          <p>Collectible bears, nutcrackers, snowmen, and rare holiday editions.</p>
+        </div>
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">26 letters</span>
+          <p>Crystal ABC blocks with suspended micro-bubbles that jiggle on touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU DO: 3 large real in-engine 4:3 captures (gaming trio), one verb per card -->
+  <section class="section" id="play" aria-labelledby="play-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <h2 id="play-h">Three ways kids play in Squishia</h2>
+          <p>Workshop conveyor rounds, crystal 3D ABC phonics, and five open play rooms in one app.</p>
+        </div>
+        <a class="link" href="#download">See system specs</a>
+      </div>
+      <div class="grid">
+        <article class="tile span-4">
+          <div class="tile__media">
+            <img src="media/play-workshop.webp" srcset="media/play-workshop-sm.webp 560w, media/play-workshop.webp 680w" sizes="(max-width: 639px) 165px, (max-width: 1023px) 342px, 410px" width="680" height="510" alt="Crystal Santa Bear bouncing on the Toyland workshop conveyor flanked by Gingerbread Man and Elf helpers" loading="lazy" decoding="async" data-source="client" data-subject="Toyland workshop gameplay">
+          </div>
+          <h3>Fill workshop orders</h3>
+          <p>Catch candies on the moving belt to feed holiday toys before the timer ends.</p>
+        </article>
+        <article class="tile span-4">
+          <div class="tile__media">
+            <img src="media/play-abc.webp" srcset="media/play-abc-sm.webp 560w, media/play-abc.webp 680w" sizes="(max-width: 639px) 165px, (max-width: 1023px) 342px, 410px" width="680" height="510" alt="Translucent 3D crystal gelatin letters A, B, and C glowing in front of a snowy Christmas window" loading="lazy" decoding="async" data-source="client" data-subject="Learn ABCs Find It gameplay">
+          </div>
+          <h3>Squish 26 crystal ABCs</h3>
+          <p>Press glowing gelatin letters to hear phonics sounds and play Find It rounds.</p>
+        </article>
+        <article class="tile span-4">
+          <div class="tile__media">
+            <img src="media/play-playground.webp" srcset="media/play-playground-sm.webp 560w, media/play-playground.webp 680w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 724px, 410px" width="680" height="510" alt="Snowman and Candy Teddy toys playing in the Cozy Playground room beside a pastel fireplace and hot cocoa" loading="lazy" decoding="async" data-source="client" data-subject="Cozy Playground room">
+          </div>
+          <h3>Decorate five play rooms</h3>
+          <p>Place toys, paint props, and tap music boxes across Bakery, Kitchen, Park, Arcade, and Cozy zones.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RHYTHM: full-bleed media-band using native .layer + .wrap -->
+  <section class="section" id="offline" aria-labelledby="offline-h">
+    <picture class="layer" aria-hidden="true">
+      <source media="(max-width: 639px)" srcset="media/band-icecream-plaza-phone.webp">
+      <img src="media/band-icecream-plaza.webp" width="1920" height="1200" alt="" loading="lazy" decoding="async" data-source="client" data-subject="Ice Cream Land sunset backdrop">
+    </picture>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="offline-h">Squishia offline mode for flights and trips</h2>
+        <p>Every world, level, ABC letter, and play room ships inside the app bundle. Kids play on flights and car rides with Wi-Fi switched off.</p>
+      </div>
+      <p><a class="link" href="privacy.html">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <!-- MOMENT 2: word-highlight statement for Apple Kids Category privacy promise -->
+  <section class="section statement ground-surface" id="parents" data-moment="word-highlight" aria-label="Apple Kids Category privacy">
+    <div class="wrap">
+      <div class="statement__body">
+        <p class="t-label">Apple Kids Category</p>
+        <p class="mo-wh__text">Squishia runs entirely on your device with zero third-party ads, zero tracking SDKs, and a multiplication keypad gate guarding every store screen, so children play <strong>without interruption</strong> anywhere.</p>
+      </div>
+      <div class="grid fact-cols">
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">Parent gate</span>
+          <p>Randomized multiplication prompts guard every store sheet and external link.</p>
+        </div>
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">Local saves</span>
+          <p>Stars, unlocked toys, and room layouts stay strictly on your iPhone or iPad.</p>
+        </div>
+        <div class="fact-cols__item span-4">
+          <span class="fact-cols__val">Family Sharing</span>
+          <p>Optional one-time Apple StoreKit toy packs share across your family group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS: calm section before closing showcase, every answer open -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="faq-h">Questions parents ask</h2>
+          <p>Plain answers on age range, offline play, purchases, and devices.</p>
+        </div>
+        <a class="link" href="privacy.html">Read the privacy policy</a>
+      </div>
+      <div class="span-6 start-7 faq">
+        <div class="faq__item">
+          <h3>Does Squishia show ads or track kids?</h3>
+          <p>No. Squishia contains zero ad networks, zero analytics, and zero third-party tracking SDKs.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Does Squishia work offline on iPhone and iPad?</h3>
+          <p>Yes. Every world, level, ABC letter, and play room ships in the app for flights and car rides.</p>
+        </div>
+        <div class="faq__item">
+          <h3>How does the Squishia parent gate block store taps?</h3>
+          <p>A randomized multiplication keypad guards every store sheet and external link.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Are Squishia toy packs one-time App Store purchases?</h3>
+          <p>Yes. Optional Rare Toy Box packs use Apple StoreKit with Family Sharing and zero subscriptions.</p>
+        </div>
+        <div class="faq__item">
+          <h3>Does Squishia run on Android phones or tablets?</h3>
+          <p>Not today. Squishia is built natively in Swift and Metal for iPhone and iPad on iOS 17 or later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORMS, SPECS & DOWNLOAD: closing main section on shared span-5 / span-6 start-7 split -->
+  <section class="section" id="download" aria-labelledby="download-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="download-h">Free on iPhone and iPad</h2>
+          <p>Play all four holiday worlds at no cost, built natively in Swift and Metal with CoreHaptics.</p>
+        </div>
+        <ul class="rows rows--spec">
+          <li><span class="rows__name">Devices</span><span class="rows__value">iPhone &amp; iPad, iOS 17+</span></li>
+          <li><span class="rows__name">Recommended age</span><span class="rows__value">Ages 3 to 8</span></li>
+          <li><span class="rows__name">Campaign</span><span class="rows__value">100 levels, 4 worlds</span></li>
+          <li><span class="rows__name">Alphabet mode</span><span class="rows__value">26 3D letters + voice</span></li>
+          <li><span class="rows__name">Pricing</span><span class="rows__value">Free, one-time packs</span></li>
+        </ul>
+        <div class="platform-marks" aria-label="Apple platforms and frameworks">
+          <span class="ic-tile" title="App Store"><img class="ic ic-40" src="assets/icons/app-store.svg" alt="App Store" width="40" height="40" loading="lazy" decoding="async"></span>
+          <span class="ic-tile" title="Apple"><img class="ic ic-40 ic-ink" src="assets/icons/apple.svg" alt="Apple" width="33" height="40" loading="lazy" decoding="async"></span>
+          <span class="ic-tile ic-tile--wide" title="iOS"><img class="ic ic-40 ic-wide ic-ink" src="assets/icons/ios.svg" alt="iOS" width="40" height="20" loading="lazy" decoding="async"></span>
+          <span class="ic-tile" title="Swift"><img class="ic ic-40" src="assets/icons/swift.svg" alt="Swift" width="40" height="40" loading="lazy" decoding="async"></span>
+        </div>
+        <a class="link" href="https://apps.apple.com/" target="_blank" rel="noopener">Open Squishia on the App Store</a>
+      </div>
+      <div class="frame frame--photo span-6 start-7">
+        <img class="frame__img" src="media/download-showcase.webp" srcset="media/download-showcase-sm.webp 640w, media/download-showcase.webp 900w" sizes="(max-width: 639px) 342px, 628px" width="900" height="675" alt="Squishia Crystal Santa Bear app icon and Christmas Adventure title inside Toyland workshop" loading="lazy" decoding="async" data-source="client" data-subject="Squishia App Store showcase">
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER.CLOSING: dealt footer-statement (sand lit ground) + close-word -->
+<footer class="footer closing footer--statement g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Play Squishia on iPhone and iPad</h2>
+          <p class="t-lead">100 holiday levels, 26 crystal ABC letters, zero ads.</p>
+        </div>
+        <a class="btn btn--primary" href="#download">Download Squishia<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Squishia</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="media/squishia-logo.png" alt="Squishia" width="87" height="26" loading="lazy" decoding="async"></a>
+          <p class="footer__lede">3D holiday toy and ABC game for iPhone and iPad.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Worlds</h3>
+          <ul>
+            <li><a href="#worlds">Candy Winterland</a></li>
+            <li><a href="#worlds">Ice Cream Land</a></li>
+            <li><a href="#worlds">Icy Candy Mountain</a></li>
+            <li><a href="#worlds">Toyland</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Play</h3>
+          <ul>
+            <li><a href="#play">Workshop orders</a></li>
+            <li><a href="#play">Crystal 3D ABCs</a></li>
+            <li><a href="#play">Five play rooms</a></li>
+            <li><a href="#physics">Squish engine</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Parents</h3>
+          <ul>
+            <li><a href="#parents">Kids privacy</a></li>
+            <li><a href="#offline">Offline mode</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Questions</h3>
+          <ul>
+            <li><a href="#faq">Parent FAQ</a></li>
+            <li><a href="#download">System specs</a></li>
+            <li><a href="mailto:hello@squishia.example">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Squishia</span>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:hello@squishia.example">Support</a>
+        <div class="socials"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
