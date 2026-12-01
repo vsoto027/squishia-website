@@ -1,11 +1,11 @@
 /*
-  motion.css - the micro-interactions a company site has (figma.com, x.ai): one small
+  motion.css - the micro-interactions a company site has: one small
   opt-in layer over system.css and ui/cards.css. Link it after them (data-motion on <html> is optional);
   load motion.js once (it adds the tab indicator, the number tick and the card loops).
   The layer is ON as soon as this file is linked: no attribute is needed (a hover shot of a linked card or photo
   shows the 2px lift and the 1.03 zoom). <html data-motion="off"> switches the whole layer off; data-motion="live"
   is the number tick in a headless shot (motion.js).
-  references/motion.md says what moves and how fast. Everything here answers the pointer, the
+   Everything here answers the pointer, the
   keyboard or a number coming into view once, plus the hero's one entrance on load (the end of this
   file); nothing moves because the page scrolled (that is a dealt moment's job, assets/moments).
 

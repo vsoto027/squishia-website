@@ -48,7 +48,7 @@
 .ic-tile > .ic { --ic-s: calc(var(--tile) * 0.6); }
 /* a wordmark or an odd-shaped logo is fitted into the square box, never allowed to spill out of its tile */
 .ic-tile > img.ic, .ic-file > img.ic, .ic-point > img.ic { width: var(--ic-s); object-fit: contain; }
-/* a landscape mark (Salesforce, AWS, YouTube: ic-land) and a portrait one (Google Docs, Figma: ic-tall) are drawn on their long
+/* a landscape mark (Salesforce, AWS, YouTube: ic-land) and a portrait one are drawn on their long
    side a little larger than a square mark, so a row of marks has an even weight and none reads small in its tile */
 .ic-tile > img.ic.ic-land, .ic-tile > .ic-svg.ic-land { width: calc(var(--tile) * 0.7); height: auto; max-height: 80%; }
 .ic-tile > img.ic.ic-tall, .ic-tile > .ic-svg.ic-tall { height: calc(var(--tile) * 0.68); width: auto; max-width: 80%; }

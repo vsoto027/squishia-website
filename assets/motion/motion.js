@@ -2,7 +2,7 @@
   motion.js - the moving half of the micro-interaction layer (motion.css is the rest).
   Load it once, after system.js (motion.css needs no attribute; <html data-motion="off"> turns the layer off, JS too):
     <script type="module" src="assets/motion/motion.js"></script>
-  It starts by itself. references/motion.md says what moves and how fast.
+  It starts by itself. 
 
   - the hero's entrance: .hero[data-enter] enters once on load (the h1 line by line, then the lead,
     the buttons and the facts, the picture settling), about 1.1 s, when the head line set html.m-enter
@@ -39,7 +39,7 @@ function nav() {
   if (!links || bar.dataset.mNav) return;
   bar.dataset.mNav = '1';   // no pill under the words (ST-08, ST-11): system.css draws their underline
 
-  // one menu open: the next word swaps the panel at once (figma.com); leaving the bar closes softly
+  // one menu open: the next word swaps the panel at once; leaving the bar closes softly
   let t = 0;
   bar.querySelectorAll('.nav__item').forEach(item => {
     const has = !!item.querySelector('.nav__menu');

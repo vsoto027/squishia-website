@@ -17,17 +17,16 @@
     [data-open-now] line reads "Open now, until 16:00" or "Closed, opens Tuesday at 7:30" from them, never from
     hours marked data-assumed (the brief did not give them).
   - forms: form.form is checked on submit: aria-invalid and the reason under each field to fix, a status line, the
-    focus on the first; sent by fetch only to its data-endpoint, and data-sent shown only once that answers
-    (references/system.md, Forms).
-  - moments: a page with [data-moment] loads assets/moments/moments.js (references/moments.md), which
+    focus on the first; sent by fetch only to its data-endpoint, and data-sent shown only once that answers.
+  - moments: a page with [data-moment] loads assets/moments/moments.js, which
     mounts the dealt moments once; data-ready waits for them.
   - peek: [data-peek] holds rows [data-peek-to="key"] and photographs [data-peek-for="key"] (all but
     the first hidden); the photograph changes at once (MO-07) to the row under the pointer, the
-    keyboard focus or a tap. A place's or a service's one moment (references/sections.md).
+    keyboard focus or a tap. A place's or a service's one moment.
   - phone action bar: body > nav.actionbar shows (data-bar="shown") once the hero's main button has
     scrolled off the top, and hides (data-bar="hidden", inert) while that button, or a link or button
     that does what one of the bar's does (the same address, or the same words), is on the screen;
-    never while the focus is in it (references/system.md, Nav).
+    never while the focus is in it.
   - visuals (assets/effects/fx.js and assets/ui/ui.js are loaded only when the page has any):
     * mounts every [data-fx] ground; only a ground inside the hero (.hero) moves, and not when its frame
       holds an object or a scene ([data-print], [data-scene], assets/objects). Every other one is
@@ -238,7 +237,7 @@ function openNow() {
 }
 
 /* ------------------------------------------------------------------ forms
-   form.form (references/system.md, Forms): checked on submit only, never while typing and never by a button held
+   form.form: checked on submit only, never while typing and never by a button held
    disabled before. A field that fails gets aria-invalid="true" and its reason under it (its .field__error, named by
    aria-describedby; without one, data-error on the field, else the browser's own words), the status line
    ([data-form-status], role="status") says how many to fix, and the focus moves to the first. A fixed field clears
@@ -398,8 +397,7 @@ function rgb(value) {
 }
 const hex = c => '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
 
-// The page's lit ground (references/cards.md: sand, sky, sage or painting, <html data-ground>, picked at
-// random from the three on a tech page; a page of kind other has none, it is flat). Without data-ground the
+// The page's lit ground. Without data-ground the
 // page palette picks one, so two sites never share it by default.
 const GROUNDS = ['sand', 'sky', 'sage'];
 function groundTokens() {
@@ -573,7 +571,7 @@ function guards() {
 }
 
 /* ------------------------------------------------------------------ moments
-   The page's one or two dealt moments (assets/moments, references/moments.md): loaded only when the page
+   The page's one or two dealt moments: loaded only when the page
    holds a [data-moment]; data-ready waits for them. mount is idempotent, so nothing mounts twice. */
 async function moments() {
   if (!document.querySelector('[data-moment]')) return;

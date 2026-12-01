@@ -306,7 +306,7 @@ function hostListen(host, rec) {
 
 /**
   Run cycle(api) again and again while the fragment is on screen. One cycle is 2.5 to 4 s and ends on
-  the finished picture (references/motion.md). api.wait(ms) waits that long of on-screen time;
+  the finished picture. api.wait(ms) waits that long of on-screen time;
   api.tween(ms, fn, ease) calls fn(0..1) on frames; api.alive is false after destroy.
   The waits and tweens of a cycle add up on the cycle's own timeline (api.time is its clock): each one
   ends at its place on it, so a busy page (six loops at once, a CPU renderer, a scroll) cannot stretch
@@ -495,7 +495,7 @@ export function loop(root, cycle, { still, rest = 600, rootMargin = '0px', cycle
         // a page that wants to follow the cycle (a caption, a second piece in step) listens for this
         root.dispatchEvent(new CustomEvent('ui-cycle', { bubbles: true, detail: { held: mode === 'held' } }));
         await cycle(api);
-        // a dev warning (references/motion.md): one cycle is 2.5 to 4 s, the finished picture held at most
+        // a dev warning: one cycle is 2.5 to 4 s, the finished picture held at most
         // 15% of it; a cycle that waited off screen, paused or was restarted is not measured
         const len = performance.now() - began;
         root.dispatchEvent(new CustomEvent('ui-cycle-end', { bubbles: true, detail: { ms: Math.round(len), planned: Math.round(planned), stalled } }));
