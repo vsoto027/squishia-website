@@ -279,7 +279,7 @@ main > section.section.bg-horizon:last-of-type { padding-bottom: calc(var(--sect
    container: its first rule lies on the container's left edge, the cells are spaced to fit, and its right edge is a rule too, so
    the grid is the page's own frame and never a second system across it. It is clear behind the heading (a hole in the mask)
    and fades toward the top and bottom. For a section with no row rules of its own: never over a table, pricing or a list
-   (index.json: ruled is dealt only to the sections that list it). */
+   Ruled background applies to opted-in sections. */
 .bg-ruled::before {
   background: radial-gradient(50% 44% at 50% 0%, color-mix(in oklab, var(--g-hue) calc(20% * var(--g-k)), transparent), transparent);
 }

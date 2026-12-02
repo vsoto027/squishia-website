@@ -19,7 +19,7 @@
   - forms: form.form is checked on submit: aria-invalid and the reason under each field to fix, a status line, the
     focus on the first; sent by fetch only to its data-endpoint, and data-sent shown only once that answers.
   - moments: a page with [data-moment] loads assets/moments/moments.js, which
-    mounts the dealt moments once; data-ready waits for them.
+    mounts active scroll modules once; data-ready waits for them.
   - peek: [data-peek] holds rows [data-peek-to="key"] and photographs [data-peek-for="key"] (all but
     the first hidden); the photograph changes at once (MO-07) to the row under the pointer, the
     keyboard focus or a tap. A place's or a service's one moment.
@@ -571,7 +571,7 @@ function guards() {
 }
 
 /* ------------------------------------------------------------------ moments
-   The page's one or two dealt moments: loaded only when the page
+   Interactive scroll modules: loaded only when the page
    holds a [data-moment]; data-ready waits for them. mount is idempotent, so nothing mounts twice. */
 async function moments() {
   if (!document.querySelector('[data-moment]')) return;

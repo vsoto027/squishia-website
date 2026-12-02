@@ -1,5 +1,4 @@
 .DS_Store
-.taste-skill/
 
 # Ignore everything inside assets/ except the exact production modules used by index.html & privacy.html
 assets/*

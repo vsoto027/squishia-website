@@ -416,8 +416,8 @@ main > :is(.hero, .section--hero) {
 /* the hero row (hero-product, hero-cycle): the h1 and its line left, the buttons right, across 1280 */
 .section--hero .section-head--row { max-width: none; }
 
-/* ---------------------------------------------------------------- buttons (one pair, a dealt look)
-   One pair a page, .btn--primary and .btn--secondary, in the look dealt with the page (sections.md)
+/* ---------------------------------------------------------------- buttons (primary and secondary pair)
+   One pair a page, .btn--primary and .btn--secondary, matching the active button style
    and set once on <html data-buttons>; the markup never changes:
      solid  filled primary, outlined secondary, the radius scale
      pill   pills, a chevron after the primary's label, a tinted secondary
@@ -464,7 +464,7 @@ html[data-buttons="arrow"] { --btn-glyph: url("data:image/svg+xml,%3Csvg xmlns='
 /* the drawn arrow (assets/motion: its stem grows and its head moves 3px on hover), the last child of
    a primary button, a pill or a link: <svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
    <path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>.
-   It replaces the dealt glyph, so a button never shows two */
+   It replaces the default glyph so a button never shows two */
 .m-arrow { flex: none; width: 12px; height: 12px; margin-right: -2px; overflow: visible;
            fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .btn--xl .m-arrow { width: 0.62em; height: 0.62em; stroke-width: 1.4; }
@@ -645,7 +645,7 @@ html:not([data-tone="dark"]) :is(.frame--cta, .frame--lit, .footer--statement) {
 .nav__logo { display: inline-flex; align-items: center; gap: var(--s-2); font: 500 22px/1 var(--font-display); letter-spacing: -0.02em; flex: none; }
 @media (max-width: 639px) { .nav__logo { font-size: 20px; } }
 .nav__logo svg, .nav__logo img { height: 24px; width: auto; }
-/* the brand's mark beside its name, in the accent (the client's logo replaces both). Dealt shapes:
+/* the brand's mark beside its name, in the accent (the client's logo replaces both). Mark shapes:
    <span class="mark" data-mark="dots|arc|ring|petal|leaf|stack" aria-hidden="true"></span> */
 .mark { display: inline-block; flex: none; width: 22px; height: 22px; background: var(--accent);
         -webkit-mask: var(--mark) center / contain no-repeat; mask: var(--mark) center / contain no-repeat; }
