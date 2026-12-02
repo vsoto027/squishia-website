@@ -299,8 +299,7 @@ html:is([data-buttons="arrow"], [data-buttons="block"]) .hero--photo[data-box="n
   border-radius: 0; background: none; margin-inline: calc(50% - 50vw); margin-bottom: calc(0px - var(--hpadb, 64px));
 }
 @media (max-width: 639px) { .hero--product .hero__stage:has(> img:not(.is-cutout), > picture) { margin-bottom: 0; } }
-/* every product render frame is the product on its section's ground: never a grey panel (sections.md
-   Product, rule 1); the frame keeps its size and clips a close-up at its edges */
+/* every product render frame is the product on its section's ground: never a grey panel ; the frame keeps its size and clips a close-up at its edges */
 .frame[data-product] { background: none; border: 0; padding: 0; }
 /* a hotspot on the product: a disc that opens one short spec card on hover, focus or tap */
 .ly-spot { position: absolute; z-index: 2; left: var(--x); top: var(--y); transform: translate(-50%, -50%); }

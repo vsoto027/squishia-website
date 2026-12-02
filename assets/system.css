@@ -500,7 +500,7 @@ html[data-buttons="arrow"] { --btn-glyph: url("data:image/svg+xml,%3Csvg xmlns='
 /* the type floor (system.md): text people read is 16px or more in ink; cards.css sets it for its
    card text, this for a plain card's lines */
 .card > p { color: var(--ink); font-size: var(--t-body); max-width: 52ch; }
-/* at most two boxes one inside the other (sections.md): a card whose panel holds UI drops its own
+/* at most two boxes one inside the other : a card whose panel holds UI drops its own
    box, so its title and lines sit on the page ground over the panel, or runs the
    panel flush to its sides and bottom (cards.css .panel--flush) */
 .card.card--open { --c-pad: 0px; background: none; border: 0; box-shadow: none; padding: 0; overflow: visible; }
@@ -782,7 +782,7 @@ html:not([data-tone="dark"]) :is(.frame--cta, .frame--lit, .footer--statement) {
    and the main button */
 @media (scripting: none) and (max-width: 639px) { .nav__links { display: none; } }
 
-/* nav types (dealt, sections.md). Every one is the same fixed bar on the page's .wrap; the full-width
+/* nav types . Every one is the same fixed bar on the page's .wrap; the full-width
    hover panel on a desktop and the full-screen sheet on a phone are shared, so only the bar's order
    and its panel's contents differ.
    (default) nav-mega: the logo, the words 64px right of it, the actions at the right line; the panel
@@ -905,7 +905,7 @@ html:not([data-tone="dark"]) :is(.frame--cta, .frame--lit, .footer--statement) {
 /* the legal row's end: the socials sit right of the copyright line */
 .footer__legal .socials a { width: 32px; height: 32px; }
 
-/* footer types (dealt, sections.md).
+/* footer types .
    .footer--dark: a dark ground (with .ground-inverse), the name set large top left, the
    link columns on the right. On a dark page it stays dark: a step darker than the page, a hairline
    on top (system.js sets <html data-tone="dark">), never a light slab under a dark page. */
@@ -941,7 +941,7 @@ html[data-tone="dark"] .footer--dark {
 .hours dt { color: var(--ink); } .hours dd { margin: 0; }
 .hours .is-today { font-weight: 500; }
 .hours dt.is-today::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: var(--s-2); border-radius: 999px; background: var(--accent); vertical-align: 0.2em; }
-/* the visit block (a place, sections.md), on the container's lines. Open by default: the words on the page ground,
+/* the visit block , on the container's lines. Open by default: the words on the page ground,
    no box (a box as wide as the section on a ground of its own reads as a band to the rhythm check, and a phone's
    padding moves its words off the left line). .visit--card is the panel on --g-alt for the full page, where it
    stands in a split column beside the client's photograph: from 1024px up only, at most half the container,
@@ -996,7 +996,7 @@ html[data-tone="dark"] .footer--dark {
    footer--visit]"> whose .wrap holds exactly two children, the close (.closing__cta, row 1, the
    rest of the screen) and the links (.closing__links, row 2: the columns, then the legal row). The
    close sits on the footer's own ground, so it is never a slab flush on a footer under it. Its three
-   looks (dealt, sections.md):
+   looks :
      .close--photo  the h2 and the button on one head row, then the client's photograph across the
                     .wrap down to the links (never the hero's photograph)
      .close--type   the h2 and a line, then the big button across the .wrap
@@ -1155,8 +1155,7 @@ main > .photo-band--hero:first-child > .photo-band__text { padding-top: calc(var
 .tile__media > [data-print] { position: absolute; inset: 0; }
 .tile__media > .drawing { width: min(84%, calc(84% * var(--ar, 1.5))); }
 
-/* .drawing: a product with no photograph and no object of its kind, drawn (sections.md, the weak
-   case): one inline SVG in true proportions, its lines a fixed 1.5px at every size, one part in the
+/* .drawing: a product with no photograph and no object of its kind, drawn : one inline SVG in true proportions, its lines a fixed 1.5px at every size, one part in the
    accent, dimension lines with their figures as HTML labels placed in percent of the figure.
    <figure class="drawing" style="--ar: 1.6" role="img" aria-label="..">
      <svg viewBox="0 0 1600 1000" aria-hidden="true">
